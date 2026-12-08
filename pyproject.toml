@@ -6,24 +6,27 @@ build-backend = "setuptools.build_meta"
 name = "tomato-alicat"
 dynamic = ["version"]
 authors = [
-  {name = "Alexandre Gbocho", email = "gbocho@tu-berlin.de"},
-  {name = "Peter Kraus", email = "peter.kraus@ceramics.tu-berlin.de"}
+    {name = "Peter Kraus"},
+    {name = "Alexandre Gbocho"}
+]
+maintainers = [
+    {name = "Peter Kraus", email = "peter.kraus@tu-berlin.de"},
 ]
 description = "This package is a part of tomato. It has been made for the automation of alicat devices."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.11"
 dependencies = [
-  "tomato >= 2.2rc2",
+  "tomato >= 3.0rc9, < 4.0",
   "pyserial >= 3.5"
 ]
 keywords = ["automation", "package", "alicat", "tomato"]
+license = "GPL-3.0-or-later"
 classifiers = [
   "Development Status :: 3 - Alpha",
-  "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)",
-  "Programming Language :: Python :: 3.9",
-  "Programming Language :: Python :: 3.10",
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
   "Operating System :: OS Independent"
 ]
 
