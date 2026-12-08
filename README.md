@@ -6,6 +6,10 @@ This driver is using the serial port interface of Alicat devices, see [Alicat Se
 ## Installation
 Install the package using `pip`, e.g. `pip install tomato-alicat`. No further driver-specific configuration is necessary.
 
+## Configuration
+- `address`: address of the COM (serial) port, *Required*.
+- `channel`: unit ID of the device, *Required*.
+
 ## Supported functions
 
 ### Capabilities
